@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+:root {
+  /* Custom text colors */
+  --bg-color: #0f111a;
+  --bg-alt-color: #08090e;
+  --bg-text: #a1a1a1;
+  --fg-text: #f5f5f5;
+  --title-text: #f5f5f5;
+  --paragraph-text: #f5f5f5;
+  --accent-text: #a1a1a1;
+  --accent-text-strong: #d4d4d4;
+}
+
+body {
+  background-color: var(--bg-alt-color);
+  color: var(--fg-text);
+}
+
+/* ==========================
+   THEMES
+   ========================== */
+
+/* UTOPIA — calming green accents */
+.theme-utopia {
+  /* Regular text now has a green tint */
+  --title-text: #ecfccb; /* lime-100 — gentle organic glow */
+  --paragraph-text: #c9e5a1; /* lime-300 — soft green warmth */
+
+  /* Accents shift brighter & deeper to stay distinct */
+  --accent-text: #7ccb0f; /* lime-600 — strong natural green */
+  --accent-text-strong: #5b8d21; /* lime-800 — earthy, rooted */
+}
+
+/* DYSTOPIA — red warning accents */
+.theme-dystopia {
+  /* Regular text tinted with a subtle red cast */
+  --title-text: #fee2e2; /* red-100 — cold, haunted pale red */
+  --paragraph-text: #fca5a5; /* red-300 — uneasy, sickly tint */
+
+  /* Accents get deeper / more hostile */
+  --accent-text: #dc2626; /* red-600 — dangerous, severe */
+  --accent-text-strong: #7f1d1d; /* red-900 — oppressive authority */
+}
+
+/* CORPORATE — blue accents */
+.theme-corporate {
+  /* Regular text carries light corporate-blue tint */
+  --title-text: #dbeafe; /* blue-100 — clean, polished, modern */
+  --paragraph-text: #93c5fd; /* blue-300 — light tech blue */
+
+  /* Accents shift to richer, trust-heavy blues */
+  --accent-text: #2563eb; /* blue-600 — primary brand blue */
+  --accent-text-strong: #1e3a8a; /* blue-900 — enterprise navy */
+}
+
+/* NEUTRAL — pure zinc, minimal accent */
+.theme-neutral {
+  /* Regular text: warmer grayscale to increase personality */
+  --title-text: #f5f5f5; /* zinc-100 — clean, readable */
+  --paragraph-text: #e5e5e5; /* zinc-200 — soft light gray */
+
+  /* Accents now stronger so they don’t blend into text */
+  --accent-text: #a1a1a1; /* zinc-400 — light but visible */
+  --accent-text-strong: #d4d4d4; /* zinc-300 — neutral highlight */
+}
+
+/* ==========================
+   COMPONENT CLASSES
+   ========================== */
+
+.title {
+  color: var(--title-text);
+  font-weight: 600;
+  font-size: clamp(1.875rem, 1.25vw + 1rem, 2.5rem);
+  line-height: 1.2;
+}
+
+.title-accent {
+  color: var(--accent-text);
+  font-weight: 700;
+  font-size: clamp(2rem, 1.5vw + 1rem, 2.75rem);
+  line-height: 1.2;
+}
+
+.paragraph {
+  color: var(--paragraph-text);
+  line-height: 1.65;
+}
+
+.paragraph-accent {
+  color: var(--accent-text-strong);
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+
+/* Stars 
+------------------------------------- */
+.space, .stars {
+  border-radius: 8rem;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.stars {
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #eee, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 40px 70px, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 90px 40px, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 130px 80px, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 160px 120px, #ddd, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  animation: zoom 5s infinite;
+  opacity: 0;
+}
+
+.stars:nth-child(1) {
+  background-position: 50% 50%;
+  animation-delay: 0s;
+}
+.stars:nth-child(2) {
+  background-position: 20% 60%;
+  animation-delay: 1s;
+}
+.stars:nth-child(3) {
+  background-position: -20% -30%;
+  animation-delay: 2s;
+}
+.stars:nth-child(4) {
+  background-position: 40% -80%;
+  animation-delay: 3s;
+}
+.stars:nth-child(5) {
+  background-position: -20% 30%;
+  animation-delay: 4s;
+}
+
+@keyframes zoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+    animation-timing-function: ease-in;
+  } 
+  85% {
+    opacity: 1;
+    transform: scale(2.8);
+    animation-timing-function: linear;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(3.5);
+  }
+}

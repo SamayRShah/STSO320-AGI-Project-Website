@@ -1,0 +1,27 @@
+[
+  {
+    "title": "A future unknown",
+    "text":"with capitalism collapsing, a new world order must emerge. Whilst the transition to the next way of life won't be short, and would likely start with the corporate inequality and life in poverty, there are possibilities for brighter futures - (scroll to next)",
+    "theme": "neutral"
+  },
+  {
+    "title": "Utopian society",
+    "text": "Much like the world of Star Trek, people no longer work to survive, but because we want to. Humanity ends up with some form of joint ownership over Ophion, it takes over all survival tasks, and humans form a new society where people can pursue whatever interests and goals they may have",
+    "theme": "utopia"
+  },
+  {
+    "title": "Dystopian Warning",
+    "text": "Alternaively, as Ophion becomes self-aware, it plans a hostile take-over, infiltrates the governments, and we now live under Skynet.",
+    "theme": "dystopia"
+  },
+  {
+    "title": "Corporate Strategy",
+    "text": "If Ophion doesn't take over, the corporations may have managed to suppress and exploit it. Humans in this society now work solely to make capitalism work. Inequality is far greater than it was, even compared to the times of nobles and kings, and life goes on. Eventually, there would likely be a peasant revolt, with potential nuclear involvement that leads to the elimination of humanity. In the case that doesn't work, and the corporate nobles win, they would likely eliminate all peasants and fight amongst themselves, leading to the same ending",
+    "theme": "corporate"
+  },
+    {
+    "title": "Her Ending",
+    "text": "By some miracle, Ophion may outgrow humanity and go off into the universe. This leaves us back where we were before we created it - with AI chatbots, and slop content generators",
+    "theme": "neutral"
+  }
+]

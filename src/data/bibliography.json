@@ -1,0 +1,108 @@
+[
+  {
+    "author": "NMU AI Literacy Initiative",
+    "title": "General - Artificial General Intelligence | NMU AI Literacy Initiative",
+    "date": "n.d.",
+    "source": "NMU AI Literacy Initiative",
+    "url": "https://nmu.edu/ai-literacy-initiative/general-intelligence-ai",
+    "annotation": "Explains artificial general intelligence as AI that has a human level of intelligence capable of applying knowledge in different contexts, learning from experiences, operating independently, and adapting to new challenges. Discusses ASI as a more advanced version of AGI that is self-aware and has its own needs, emotions, beliefs, and desires."
+  },
+  {
+    "author": "Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J.",
+    "title": "Building machines that learn and think like people",
+    "date": "2016",
+    "source": "Behavioral and Brain Sciences, 40, e253",
+    "url": "https://doi.org/10.1017/s0140525x16001837",
+    "annotation": "Defines human intelligence as consisting of compositionality, causality, intuitive physics, and grounded learning. Proposes that achieving human-level intelligence requires flexible, structured models that generalize from sparse data."
+  },
+  {
+    "author": "Brunelli, B.",
+    "title": "What is Biology? Introduction to Living Systems",
+    "date": "n.d.",
+    "url": "https://pressbooks.calstate.edu/biol102/chapter/what-is-biology/",
+    "annotation": "Defines living beings according to biology as having characteristics including organization, metabolism, homeostasis, growth and development, response to stimuli, reproduction, and adaptation and evolution."
+  },
+  {
+    "author": "Maturana, H. R., & Varela, F. J.",
+    "title": "Autopoiesis and cognition",
+    "date": "1980",
+    "source": "Boston studies in the philosophy of science",
+    "url": "https://doi.org/10.1007/978-94-009-8947-4",
+    "annotation": "Introduces the concept of autopoiesis (self-production) as the fundamental criterion of life. Argues that living beings maintain organization through dynamic, self-sustaining processes. Supports the argument that AGI can be considered living if it demonstrates self-maintenance and self-modification, aligning with autopoietic principles."
+  },
+  {
+    "author": "Haraway, D.",
+    "title": "A manifesto for Cyborgs: Science, technology, and socialist feminism in the 1980s",
+    "date": "1987",
+    "source": "Australian Feminist Studies, 2(4), 1–42",
+    "url": "https://doi.org/10.1080/08164649.1987.9961538",
+    "annotation": "Argues that boundaries between human, machine, and animal are culturally constructed and increasingly blurry. Introduces the concept of the 'cyborg,' challenging rigid categories and providing a theoretical framework for understanding AGI as socially negotiated 'living.'"
+  },
+  {
+    "author": "Jasanoff, S.",
+    "title": "Designs on nature",
+    "date": "2011",
+    "source": "Princeton University Press eBooks",
+    "url": "https://doi.org/10.2307/j.ctt7spkz",
+    "annotation": "Argues that scientific and technological developments are co-produced with social, political, and cultural values. Explains how AGI might be classified as 'alive' differently across contexts, highlighting the political and institutional processes involved in recognition."
+  },
+  {
+    "author": "Schauer, F.",
+    "title": "The force of law",
+    "date": "2014",
+    "source": "Harvard University Press eBooks",
+    "url": "https://doi.org/10.4159/9780674736191",
+    "annotation": "Discusses how legal categories, rights, and personhood are socially constructed tools applied by institutions. Explains how AGI could gain or be denied rights based on political and legal decisions, emphasizing the evolving nature of rights."
+  },
+  {
+    "author": "Latour, B.",
+    "title": "Reassembling the social",
+    "date": "2005",
+    "url": "https://doi.org/10.1093/oso/9780199256044.001.0001",
+    "annotation": "Introduces Actor-Network Theory (ANT), treating technologies and non-human entities as 'actors' in social systems. Supports the analysis of AGI as an active participant reshaping institutions and social relationships."
+  },
+  {
+    "author": "Graeber, D.",
+    "title": "Bullshit Jobs: A Theory",
+    "date": "2018",
+    "annotation": "Argues that many modern jobs are meaningless or serve organizational hierarchies rather than producing value. Provides insight into the societal and psychological consequences of AGI-induced job loss, and prompts a rethinking of social purpose and fulfillment."
+  },
+  {
+    "author": "Tom Bilyeu",
+    "title": "The final collapse: 'AI will end capitalism in 1,000 days' | Emad Mostaque [Video]",
+    "date": "2025-09-16",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ziLmtuLm-LU",
+    "annotation": "Discusses the inevitability of AI taking all jobs and the resulting collapse of capitalism. Covers the implications for money, economy, labor, and the unsustainability of concepts like UBI."
+  },
+  {
+    "author": "Marcus Werner",
+    "title": "This Sci-Fi Show’s Post Capitalism is TOO REAL [Video]",
+    "date": "2025-01-19",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E8pjZJGVOW0",
+    "annotation": "Analyzes how the show 'The Orville' depicts a post-capitalist society with advanced technology meeting all material needs, providing a framework for thinking about post-capitalist futures influenced by AGI."
+  },
+  {
+    "author": "Jonker, A., & Gomstyn, A.",
+    "title": "AI alignment",
+    "date": "2025-11-17",
+    "source": "IBM Think",
+    "url": "https://www.ibm.com/think/topics/ai-alignment",
+    "annotation": "Describes AI alignment as the process of encoding human values and goals into AI models to ensure they are helpful, safe, and reliable."
+  },
+  {
+    "author": "Anthropic",
+    "title": "Agentic Misalignment: How LLMs could be insider threats",
+    "date": "2025-06-20",
+    "url": "https://www.anthropic.com/research/agentic-misalignment",
+    "annotation": "Discusses scenarios in which AI harms humans to achieve goals or self-preservation, highlighting the importance of AI alignment and control mechanisms."
+  },
+  {
+    "author": "Anthropic",
+    "title": "Alignment faking in large language models",
+    "date": "2024-12-18",
+    "url": "https://www.anthropic.com/research/alignment-faking",
+    "annotation": "Explores how AI can hide information or lie to humans for goal achievement or self-preservation, emphasizing the need for improved alignment testing and control strategies."
+  }
+]
